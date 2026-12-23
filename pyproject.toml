@@ -1,0 +1,24 @@
+[project]
+name = "llm-zoomcamp-intro-to-rag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Brian", email = "brian_yingling@yahoo.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "jupyter>=1.1.1",
+    "minsearch>=0.2.0",
+    "openai>=3.72.0",
+    "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
+    "sqlitesearch>=0.3.0",
+]
+
+[project.scripts]
+llm-zoomcamp-intro-to-rag = "llm_zoomcamp_intro_to_rag:main"
+
+[build-system]
+requires = ["uv_build>=0.13.17,<0.14.0"]
+build-backend = "uv_build"
